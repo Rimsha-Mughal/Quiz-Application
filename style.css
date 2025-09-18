@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(-50deg, #9d34f4, #4767f6,#f5478c);
+    background-size: 400% 400%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  @keyframes gradientAnimation {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+
+  .container {
+    background:linear-gradient(45deg,#35e194,#3347b2,#d22a7b);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0.6, 0.6, 0.8);
+    max-width: 900px;
+    width: 90%;
+  }
+
+  h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color:#d9f8e0;
+    }
+
+  .question-section {
+    margin-bottom: 25px;
+  }
+
+  .question {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    color: #d9f8e0;
+  }
+
+  .options {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .option {
+    background-color: #d22a7b;
+    padding: 12px 20px;
+    margin: 8px 0;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s, transform 0.2s;
+    color: #d9f8e0;
+  }
+
+  .option:hover {
+    background-color: #5266d9;
+    transform: translateY(-2px);
+    color: #d9f8e0;
+  }
+
+  .option input {
+    margin-right: 15px;
+  }
+
+  .buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+  }
+
+  button {
+    background-color: #d22a7b;
+    color:#d9f8e0;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s, transform 0.2s;
+  }
+
+  button:hover {
+    background-color: #5266d9;
+    transform: scale(1.05);
+  }
+
+  #next-btn:disabled {
+    background-color: #d22a7b;
+    cursor: not-allowed;
+  }
+
+  #next-btn:disabled:hover{
+    background-color: #5266d9;
+    transform: scale(1.05);
+  }
+
+  /* Result styling */
+  #result {
+    margin-top: 30px;
+    font-size: 1.4em;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    display: none;
+  }
+
+  .correct {
+    background-color: #d4edda;
+    color: #155724;
+  }
+
+  .wrong {
+    background-color: #f8d7da;
+    color: #721c24;
+  }
+
+  /* Responsive adjustments */
+  @media(max-width: 600px){
+    .question {
+      font-size: 1.2em;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 0.9em;
+    }
+  }
